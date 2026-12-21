@@ -4,7 +4,7 @@
 
 [![CI](https://github.com/LeoJan0428/no-yapping-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/LeoJan0428/no-yapping-agent/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
-[![Active Skills](https://img.shields.io/badge/Agent_Skills-14-blue.svg)](#現役-agentos-全域技能清冊-14-active-skills)
+[![Active Skills](https://img.shields.io/badge/Agent_Skills-15-blue.svg)](#現役-agentos-全域技能清冊-15-active-skills)
 [![Tests](https://img.shields.io/badge/Pytest-32_Passed-brightgreen.svg)](./tests/)
 
 > **不只是「叫 AI 講重點」的 Prompt**——而是一套 **會自我單元測試的 AI Agent `dotfiles`、抗 IKIWISI 動態訪談、0-Token 提醒 Hook 與全域 Git 金鑰防線套件**，跨專案自動生效於 **Antigravity、Claude Code、Cursor、GitHub Copilot 與 Aider**（並可選配 Obsidian 作為長青知識與儀表板視覺層）。
@@ -32,7 +32,7 @@
 <WORKSPACE_ROOT>/
 ├── no-yapping-agent/                # 全域 AgentOS Dotfiles + 跨專案長青知識庫 (SSOT)
 │   ├── AGENTS.md                    # 全域憲法 (<= 50 行 / <= 4,500 字元)，連結至 ~/.gemini/config/AGENTS.md
-│   ├── 00-AgentOS/                  # 14 大技能 / Git & Antigravity Hooks / Workflows / PROFILE / GLOSSARY
+│   ├── 00-AgentOS/                  # 15 大技能 / Git & Antigravity Hooks / Workflows / PROFILE / GLOSSARY
 │   ├── 02-Areas/                    # 長青知識資產（含 Software-Architecture/ 4 張架構模式卡）
 │   ├── 05-Templates/                # 治理與筆記範本（含 Architecture_Playbook_Template.md）
 │   ├── scripts/ & tests/            # 10 項治理稽核腳本與 32 支 pytest 測試
@@ -68,7 +68,7 @@ pytest -q
 
 ---
 
-## 🛠️ 現役 AgentOS 全域技能清冊 (14 Active Skills)
+## 🛠️ 現役 AgentOS 全域技能清冊 (15 Active Skills)
 
 所有技能原始檔集中於 `00-AgentOS/skills/`，透過 Junction / Symlink 同步至 `.agents`、`.claude`、`.cursor` 與 `~/.gemini/config/skills/`：
 
@@ -88,6 +88,7 @@ pytest -q
 | **`to-tickets`** | **將 SPEC 拆解為 Given/When/Then 微型工單** | `/to-tickets` | Markdown |
 | **`handoff`** | **知識升遷、50/60 行雙上限校驗與 `CONTEXT.md` 交接** | `/handoff`、20+ 輪 Hook 自動提醒 | Git Log, `CONTEXT.md` |
 | **`ask-matt`** | **AgentOS 技能與系統架構諮詢助手** | `/ask-matt` | 知識庫參照 |
+| **`agent-browser`** | **零截圖高速網頁操作與互動測試**（`snapshot -i` 互動樹＋`batch` 批次執行，免每步截圖） | 測試網站／`localhost`、`/agent-browser` | `agent-browser` CLI（選配）, Chrome |
 
 ---
 
