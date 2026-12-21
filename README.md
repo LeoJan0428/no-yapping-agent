@@ -4,7 +4,7 @@
 
 [![CI](https://github.com/LeoJan0428/no-yapping-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/LeoJan0428/no-yapping-agent/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
-[![Active Skills](https://img.shields.io/badge/Agent_Skills-14-blue.svg)](#active-skills-14-active-skills)
+[![Active Skills](https://img.shields.io/badge/Agent_Skills-15-blue.svg)](#active-skills-15-active-skills)
 [![Tests](https://img.shields.io/badge/Pytest-32_Passed-brightgreen.svg)](./tests/)
 
 > **Not just another "be concise" prompt.**  
@@ -66,7 +66,7 @@ pytest -q
 <WORKSPACE_ROOT>/
 ├── no-yapping-agent/                # Global AgentOS dotfiles + Evergreen Knowledge Vault (SSOT)
 │   ├── AGENTS.md                    # Global constitution (<= 50 lines / <= 4,500 chars)
-│   ├── 00-AgentOS/                  # 14 skills, Git & Antigravity hooks, workflows, PROFILE, GLOSSARY
+│   ├── 00-AgentOS/                  # 15 skills, Git & Antigravity hooks, workflows, PROFILE, GLOSSARY
 │   ├── 02-Areas/                    # Evergreen notes + Software-Architecture/ playbooks
 │   ├── 05-Templates/                # Project & note templates (Core Obsidian compatible)
 │   ├── scripts/ & tests/            # 10 governance audits + 32 pytest tests
@@ -78,7 +78,7 @@ pytest -q
 
 ---
 
-## 🛠️ Active Skills (14 Active Skills)
+## 🛠️ Active Skills (15 Active Skills)
 
 Canonical skills live in `00-AgentOS/skills/` and are mapped into `.agents/skills`, `.claude/skills`, `.cursor/skills`, and `~/.gemini/config/skills/`.
 
@@ -101,6 +101,7 @@ Canonical skills live in `00-AgentOS/skills/` and are mapped into `.agents/skill
 | **`to-tickets`** | **Decompose `SPEC.md` into Given/When/Then micro-tickets** | `/to-tickets` | Markdown |
 | **`handoff`** | **Knowledge promotion, 50/60-line window trim & `CONTEXT.md` handoff** | `/handoff`, 20-turn hook prompt | Git Log, `CONTEXT.md` |
 | **`ask-matt`** | **AgentOS skill & workflow advisor** | `/ask-matt` | Vault docs |
+| **`agent-browser`** | **Zero-screenshot fast browser testing & web interaction** (`snapshot -i` interactive tree + `batch` execution) | Test website / `localhost`, `/agent-browser` | `agent-browser` CLI (optional), Chrome |
 
 ---
 
